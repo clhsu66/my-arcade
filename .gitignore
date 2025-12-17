@@ -1,0 +1,22 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build / distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# IDE / editor configs (optional, in case they appear)
+.idea/
+.vscode/
+
